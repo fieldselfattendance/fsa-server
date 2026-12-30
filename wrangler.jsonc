@@ -1,0 +1,7 @@
+{
+  "name": "fsa-server",
+  "main": "worker.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "d1_databases": [{ "binding": "DB", "database_name": "fsa-db", "database_id": "efa1b574-d537-4842-9522-139c2a68719c" }]
+}
